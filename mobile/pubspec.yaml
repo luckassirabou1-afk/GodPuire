@@ -1,0 +1,83 @@
+name: godpuire
+description: GodPuiré — Gestion transparente des dons d'église en Afrique de l'Ouest.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Sélecteur de fichiers
+  file_picker: ^11.0.2
+
+  # Gestion des permissions
+  permission_handler: ^12.0.1
+
+  # Sélection et capture d'images
+  image_picker: ^1.1.2
+
+  # Génération d'identifiants uniques
+  uuid: ^4.5.1
+
+  # Vérification de la connexion Internet
+  connectivity_plus: ^7.1.1
+
+  # URL Launcher (support, WhatsApp, email...)
+  url_launcher: ^6.3.0
+
+  # Chargement d'images réseau avec cache
+  cached_network_image: ^3.4.1
+
+  # Indicateur de chargement
+  flutter_spinkit: ^5.2.1
+
+  # Format SVG (logos d'églises, icônes)
+  flutter_svg: ^2.2.0
+
+  # UI & Design
+  cupertino_icons: ^1.0.6
+  google_fonts: ^8.1.0
+  
+  # Firebase (versions stables)
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.4
+  cloud_firestore: ^6.6.0
+  firebase_messaging: ^16.4.1
+  
+  # State Management (downgradé pour compatibilité avec flutter_test)
+  flutter_riverpod: ^2.6.1
+  
+  # Utilities
+  intl: ^0.20.2
+  fl_chart: ^1.2.0
+  pdf: ^3.13.0
+  printing: ^5.15.0
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # Networking
+  dio: ^5.4.0
+  
+  # Forms & Validation
+  flutter_form_builder: ^10.3.0+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.1.11
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

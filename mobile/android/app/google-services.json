@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820669777828",
+    "project_id": "godpuire",
+    "storage_bucket": "godpuire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820669777828:android:6b2af317ff400e46c92331",
+        "android_client_info": {
+          "package_name": "com.godpuire.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVqOJSv2ivz5XzD_WOXW4tktx_r0kyoKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
