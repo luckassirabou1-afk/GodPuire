@@ -1,0 +1,42 @@
+{
+  "name": "godpuire-backend",
+  "version": "1.0.0",
+  "description": "Backend API for GodPuire",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "jest",
+    "migrate": "node-pg-migrate up",
+    "rollback": "node-pg-migrate down"
+  },
+  "keywords": [
+    "godpuire",
+    "express",
+    "postgresql",
+    "firebase",
+    "ligdicash"
+  ],
+  "author": "GodPuire",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.4.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.0",
+    "node-cron": "^4.2.1",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.16.3",
+    "pino": "^9.7.0",
+    "zod": "^4.0.5"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.3"
+  }
+}
