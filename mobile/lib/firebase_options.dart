@@ -9,7 +9,7 @@ import 'package:flutter/foundation.dart'
 /// Example:
 /// ```dart
 /// import 'firebase_options.dart';
-/// //
+/// // ...
 /// await Firebase.initializeApp(
 ///   options: DefaultFirebaseOptions.currentPlatform,
 /// );
@@ -57,7 +57,6 @@ class DefaultFirebaseOptions {
     projectId: 'godpuire',
     storageBucket: 'godpuire.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyB8fspRc1meAWhJGBoamp2bWJ4CYuMff18',
     appId: '1:820669777828:ios:fd33ce07b14f2e8ec92331',
@@ -66,7 +65,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'godpuire.firebasestorage.app',
     iosBundleId: 'com.example.mobile',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyB8fspRc1meAWhJGBoamp2bWJ4CYuMff18',
     appId: '1:820669777828:ios:fd33ce07b14f2e8ec92331',
